@@ -23,14 +23,16 @@ A lightweight KDE Plasma 6 widget for managing todo lists backed by a local `tod
 1. Clone this repository and ensure the helper script is executable:
 
 ```bash
-git clone https://github.com/&lt;your-username&gt;/plasma-git-todo.git
+git clone https://github.com/<your-username>/plasma-git-todo.git
 cd plasma-git-todo
 chmod +x contents/code/git-todo.sh
 ```
 
 2. Install the widget using `kpackagetool6` (assuming `metadata.json` and `contents/` are at the repository root):
 
-<pre><code>kpackagetool6 -t Plasma/Applet -i .</code></pre>
+```bash
+kpackagetool6 -t Plasma/Applet -i .
+```
 
 To update an existing installation after pulling changes:
 
