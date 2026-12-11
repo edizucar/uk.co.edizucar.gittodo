@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Id": "uk.co.edizucar.gittodo",
+        "Name": "Git Todo",
+        "Description": "Simple todo list backed by a JSON file and synced via Git",
+        "Icon": "view-task",
+        "Authors": [
+            {
+                "Name": "Ediz Ucar",
+		"Name": "Google Gemini"
+            }
+        ],
+        "Version": "0.1.0",
+        "Category": "Utilities",
+        "EnabledByDefault": true
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "KPackageStructure": "Plasma/Applet"
+}
