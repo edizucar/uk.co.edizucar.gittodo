@@ -54,9 +54,9 @@ kpackagetool6 -t Plasma/Applet -r uk.co.edizucar.gittodo
 
 ```bash
 cd /path/to/your/todo-repo
-git remote add origin &lt;your-git-remote-url&gt;
+git remote add origin <your-git-remote-url>
 git push -u origin main
-```bash
+```
 
 4. Click **Sync** in the widget whenever you want to pull remote changes and push local updates.
 
